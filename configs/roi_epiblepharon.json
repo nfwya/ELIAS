@@ -1,0 +1,10 @@
+{
+  "disease":   "epiblepharon",
+  "y_start":   0.50,
+  "y_end":     0.80,
+  "x_start":   0.15,
+  "x_end":     0.85,
+  "blur_kernel": 51,
+  "blur_sigma":  15.0,
+  "note": "Lower eyelid margin and eyelash-cornea interface — defined a priori based on clinical diagnostic criteria for epiblepharon (misdirected cilia contacting corneal surface)."
+}
